@@ -1,0 +1,6 @@
+{
+  "name": "OLIGARCH: THE SINGULARITY ENGINE",
+  "description": "Terminal financiera incremental de alta densidad: construye un imperio industrial de 340 sectores, sintetiza compuestos químicos, publica teorías científicas, derrota al índice Forbes y alcanza la singularidad económica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

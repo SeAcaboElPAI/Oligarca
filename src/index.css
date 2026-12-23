@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-obsidian: #090b10;
+  --color-panel: #0f131b;
+  --color-panel-alt: #141923;
+  --color-hairline: #1e2636;
+  --color-emerald-term: #10b981;
+  --color-gold-term: #f59e0b;
+  --color-crimson-term: #ef4444;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #090b10;
+    color: #eef1f6;
+    font-family: "Manrope", system-ui, sans-serif;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #f59e0b;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp custom scrollbars for high-density terminal panels */
+.term-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #283246 #0c0f16;
+}
+
+.term-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.term-scroll::-webkit-scrollbar-track {
+  background: #0c0f16;
+}
+
+.term-scroll::-webkit-scrollbar-thumb {
+  background: #283246;
+}
+
+.term-scroll::-webkit-scrollbar-thumb:hover {
+  background: #3b4963;
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -36px) scale(1.06);
+  }
+}
+
+.animate-float-up {
+  animation: float-up 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-up {
+    animation: none;
+    opacity: 0;
+  }
+}
