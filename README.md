@@ -121,7 +121,8 @@ Zero build tools, zero `npm install`, zero bundlers. Runs natively in any modern
 
 1. **Upload the 7 files** (`index.html`, `styles.css`, `data.js`, `engine.js`, `ui.js`, `LICENSE`, `README.md`) to the root of `SeAcaboElPAI/Oligarca`.
 2. **Activate GitHub Pages:**
-   * Open **Settings** $ightarrow$ **Pages**.
+   * Open **Settings** $
+ightarrow$ **Pages**.
    * Under **Build and deployment**, set **Source** to `Deploy from a branch`.
    * Select branch `main` and folder `/ (root)`, then click **Save**.
 3. **Execute:** Access your live terminal at `https://SeAcaboElPAI.github.io/Oligarca/` in under 60 seconds.
